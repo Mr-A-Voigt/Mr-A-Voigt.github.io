@@ -162,6 +162,7 @@ div.top-container {
 }
 
 .back-button {
+    visibility: hidden;
     width: auto;
     height: 6vmax;
     max-height: 40px;
@@ -171,6 +172,7 @@ div.top-container {
 }
 
 .home-button {
+    visibility: hidden;
     width: auto;
     height: 6vmax;
     max-height: 40px;
