@@ -8,7 +8,7 @@ const ønsker = [
 
     {
         prioritet: 0,
-        type: "Mørklægnings<br>gardin",
+        type: "Mørklægnings-<br>gardin",
         link: "gardinInfo.html"
     },
     {
