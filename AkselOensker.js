@@ -7,11 +7,20 @@ const ønsker = [
     // Husk at holde koden ren og pæn, så det er nemt at tilføje flere ønsker senere og læse koden.
 
     {
-    prioritet: 0,
-    type: "Eksempel",
-    navn: "Eksempel på produkt",
-    pris: 9999.99,
-    link: "AVwNoLinkYetJul.html"
+        prioritet: 0,
+        type: "Mørklægningsgardin",
+        link: "gardinInfo.html"
+    },
+    {
+        prioritet: 0,
+        type: "Natbord",
+        navn: "Bare et lille bord som jeg kan have mine ting på ved sengen",
+    },
+    {
+        prioritet: 0,
+        type: "raspberry pi 4",
+        navn: "raspberry pi 4 model b 4gb ram",
+        link: "https://www.google.dk/search?q=raspberry+pi+4+model+b+4gb"
     }
 
 
