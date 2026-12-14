@@ -20,7 +20,7 @@ const ønsker = [
         prioritet: 0,
         type: "raspberry pi 4",
         navn: "raspberry pi 4 model b 4gb ram",
-        link: "https://www.google.dk/search?q=raspberry+pi+4+model+b+4gb"
+        link: "piMugligheder.html"
     }
 
 
